@@ -1,8 +1,8 @@
 import React from 'react';
 
 const context = {
-    setTab: () => {},
-    countTab: () => {}
+    setGamesCount: () => {},
+    countTab: 0
 };
 
 export const TabContext = React.createContext(context)

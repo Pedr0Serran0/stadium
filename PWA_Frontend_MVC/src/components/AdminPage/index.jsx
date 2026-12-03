@@ -13,7 +13,7 @@ import Stadium from "./components/Stadium";
 import Users from "./components/Users";
 import Tickets from "./components/Tickets";
 import { TabContext } from "./contexts/TabProvider";
-import Games from "./fetchHook";
+import Games from "./components/Games";
 import Badge from 'react-bootstrap/Badge'
 
 

@@ -2,11 +2,11 @@ import React, { useMemo, useState } from "react";
 import { TabContext } from "./TabContext"
 
 export const TabProvider = ({children}) => {
-    const [tab, setTab] = useState([]);
+    const [gamesCount, setGamesCount] = useState(0);
 
     const value = useMemo(
-        () => ({setTab, countTab: tab.length}),
-        [tab]
+        () => ({setGamesCount, countTab: gamesCount}),
+        [gamesCount]
     );
 
     return(
